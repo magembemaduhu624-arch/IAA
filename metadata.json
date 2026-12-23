@@ -1,0 +1,6 @@
+{
+  "name": "IAA Time Table Scheduling App",
+  "description": "Mobile-first academic timetable scheduling app for the Institute of Accountancy Arusha (IAA) with Student, Lecturer, and Administrator dashboards, conflict detection, reminders, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
